@@ -19,12 +19,14 @@ Here is a list of my projects.
 ----
 
 <!-- Projects -->
-*  🚀 ![26 stars](https://img.shields.io/badge/stars-26-grey?style=flat&logo=github&label=) [awesome-excel](https://github.com/sancarn/awesome-excel) - A curated list of awesome Microsoft Excel resources
-*  🚀 ![3 stars](https://img.shields.io/badge/stars-3-grey?style=flat&logo=github&label=) [xll-python](https://github.com/sancarn/xll-python) - Experimental distributable / fully-embedded python runtime in an XLL addin. AI:X
+*  🚀 ![33 stars](https://img.shields.io/badge/stars-33-grey?style=flat&logo=github&label=) [stdVBA-examples](https://github.com/sancarn/stdVBA-examples) - Examples of how to use the stdVBA library. (🤖 Includes some AI generated examples)
+*  🚀 ![0 stars](https://img.shields.io/badge/stars-0-grey?style=flat&logo=github&label=) [excel-learning-comparrison](https://github.com/sancarn/excel-learning-comparrison) - A feature and price comparison of interactive Excel learning sites.
 *  🚀 ![0 stars](https://img.shields.io/badge/stars-0-grey?style=flat&logo=github&label=) [homeservers](https://github.com/matrix-masi/homeservers) - 🤖 A list of homeservers
 *  🚀 ![652 stars](https://img.shields.io/badge/stars-652-grey?style=flat&logo=github&label=) [awesome-vba](https://github.com/sancarn/awesome-vba) - A curated list of awesome VBA/VB6 frameworks, libraries, software and resources
-*  🚀 ![414 stars](https://img.shields.io/badge/stars-414-grey?style=flat&logo=github&label=) [stdVBA](https://github.com/sancarn/stdVBA) - VBA Standard Library - A Collection of libraries to form a common standard layer for modern VBA applications.
 *  🚀 ![0 stars](https://img.shields.io/badge/stars-0-grey?style=flat&logo=github&label=) [sancarn](https://github.com/sancarn/sancarn) - 🤖 My profile readme
+*  🚀 ![26 stars](https://img.shields.io/badge/stars-26-grey?style=flat&logo=github&label=) [awesome-excel](https://github.com/sancarn/awesome-excel) - A curated list of awesome Microsoft Excel resources
+*  🚀 ![4 stars](https://img.shields.io/badge/stars-4-grey?style=flat&logo=github&label=) [xll-python](https://github.com/sancarn/xll-python) - Experimental distributable / fully-embedded python runtime in an XLL addin. AI:X
+*  🚀 ![414 stars](https://img.shields.io/badge/stars-414-grey?style=flat&logo=github&label=) [stdVBA](https://github.com/sancarn/stdVBA) - VBA Standard Library - A Collection of libraries to form a common standard layer for modern VBA applications.
 *  🚀 ![3 stars](https://img.shields.io/badge/stars-3-grey?style=flat&logo=github&label=) [regex-m](https://github.com/sancarn/regex-m) - Pure PowerQuery/Mashup regex engine with a parser, bytecode compiler, and virtual machine
 *  🚀 ![1 stars](https://img.shields.io/badge/stars-1-grey?style=flat&logo=github&label=) [opennet-analyser](https://github.com/sancarn/opennet-analyser) - 🤖 A massively parallel network simulation engine
 *  🚀 ![1 stars](https://img.shields.io/badge/stars-1-grey?style=flat&logo=github&label=) [read-first](https://github.com/sancarn/read-first) - 🤖 Windows tool to read the first line or megabyte of any file
@@ -33,8 +35,7 @@ Here is a list of my projects.
 *  🚀 ![0 stars](https://img.shields.io/badge/stars-0-grey?style=flat&logo=github&label=) [t3code](https://github.com/sancarn/t3code) - Fork for contribution
 *  🚀 ![0 stars](https://img.shields.io/badge/stars-0-grey?style=flat&logo=github&label=) [ASF](https://github.com/sancarn/ASF) - For contribution only - see original repo
 *  🚀 ![0 stars](https://img.shields.io/badge/stars-0-grey?style=flat&logo=github&label=) [vba-regex](https://github.com/sancarn/vba-regex) - A regular expression engine written entirely in VBA - for contribution to parent project only
-*  🚀 ![0 stars](https://img.shields.io/badge/stars-0-grey?style=flat&logo=github&label=) [Office-Icons-Gallery](https://github.com/sancarn/Office-Icons-Gallery) - Office icons gallery web viewer
-*  🚌 ![33 stars](https://img.shields.io/badge/stars-33-grey?style=flat&logo=github&label=) [stdVBA-examples](https://github.com/sancarn/stdVBA-examples) - Examples of how to use the stdVBA library. (🤖 Includes some AI generated examples)
+*  🚌 ![0 stars](https://img.shields.io/badge/stars-0-grey?style=flat&logo=github&label=) [Office-Icons-Gallery](https://github.com/sancarn/Office-Icons-Gallery) - Office icons gallery web viewer
 *  🚌 ![7 stars](https://img.shields.io/badge/stars-7-grey?style=flat&logo=github&label=) [vba-webviews-paper](https://github.com/sancarn/vba-webviews-paper) - A paper about usage of webviews in VBA.
 *  🚌 ![1 stars](https://img.shields.io/badge/stars-1-grey?style=flat&logo=github&label=) [sancarn.github.io](https://github.com/sancarn/sancarn.github.io) - Personal github.io page
 *  🚂 ![2 stars](https://img.shields.io/badge/stars-2-grey?style=flat&logo=github&label=) [stdVBA-scripts](https://github.com/sancarn/stdVBA-scripts) - All stdVBA tutorial scripts
